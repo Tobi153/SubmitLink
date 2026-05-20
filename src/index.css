@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* ── Raw brand palette (CSS custom properties) ── */
+:root {
+  --ghost-white:   #f1f3ff;
+  --sapphire:      #4059aa;
+  --imperial-blue: #00236f;
+  --bright-snow:   #f7f9fb;
+  --soft-blush:    #fee9e9;
+  --light-gray:    #e2e8f0;
+  --light-green:   #a7e8cc;
+  --dark-green:    #076347;
+}
+
+/* ── Tailwind theme tokens ── */
+@theme {
+  /* Brand */
+  --color-sapphire:        #4059aa;
+  --color-sapphire-dark:   #2f4590;
+  --color-sapphire-light:  #eef1fb;
+  --color-imperial-blue:   #00236f;
+
+  /* Neutrals */
+  --color-ghost-white:     #f1f3ff;
+  --color-bright-snow:     #f7f9fb;
+  --color-soft-blush:      #fee9e9;
+  --color-light-gray:      #e2e8f0;
+
+  /* Semantic */
+  --color-surface:         #f7f9fb;
+  --color-card:            #ffffff;
+  --color-border:          #e2e8f0;
+  --color-text-primary:    #0d1b4b;
+  --color-text-secondary:  #3d4f7c;
+  --color-text-muted:      #8a96b8;
+  --color-shadow-gray:     #6b7280;
+
+  /* Status */
+  --color-success:         #076347;
+  --color-success-light:   #edfaf4;
+  --color-warning:         #b45309;
+  --color-warning-light:   #fffbeb;
+  --color-warning-red:     #b91c1c;
+  --color-danger:          #b91c1c;
+  --color-danger-light:    #fee9e9;
+
+  /* Greens */
+  --color-light-green:     #a7e8cc;
+  --color-dark-green:      #076347;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: var(--bright-snow);
+  color: #0d1b4b;
+  -webkit-font-smoothing: antialiased;
+}
+
+.loader {
+  width: 48px; height: 48px;
+  border: 5px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+@keyframes rotation {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c7cee8; border-radius: 99px; }
